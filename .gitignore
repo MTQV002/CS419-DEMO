@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+
+# Project specific
+vncorenlp/
+data/
+*.pdf
+
+# System
+.DS_Store
+
+# Environments
+.env
+env/
+venv/
